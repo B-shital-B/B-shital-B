@@ -112,8 +112,8 @@ I'm a computer engineering enthusiast passionate about software development, eme
 
 <p align="left">
   <img
-    src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,idea,pycharm,figma,postman,jest,vitest&perline=10"
-    alt="Git, GitHub, GitLab, VS Code, IntelliJ IDEA, PyCharm, Figma, Postman, Jest, Vitest"
+    src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,idea,pycharm,figma,postman&perline=10"
+    alt="Git, GitHub, GitLab, VS Code, IntelliJ IDEA, PyCharm, Figma, Postman"
   />
 </p>
 
