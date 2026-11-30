@@ -15,7 +15,7 @@
       width="30"
       alt="Waving hand"
     />,
-    I'm Pratik Abhang
+    I'm Shital Bhadre
     <br />
     I am a 👨‍🎓 Computer Engineer, 💻 Developer, 📊 Analyst, 🎨 Creative Mind, 🛡️ Cybersecurity Enthusiast ....
   </h1>
