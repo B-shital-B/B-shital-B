@@ -52,11 +52,10 @@ I'm an engineer with a **Diploma in Computer Engineering** and a **B.E. in Elect
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+
 
 ### 🛡️ Cybersecurity & Networking
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Networking](https://img.shields.io/badge/Computer_Networks-0A66C2?style=for-the-badge)
 
 ### ☁️ Cloud Computing, HPC & DevOps
@@ -132,11 +131,11 @@ I'm an engineer with a **Diploma in Computer Engineering** and a **B.E. in Elect
 
 ## ✍️ Random Dev Quote
 
-> 🔍 *Every bug is a question in disguise. Stay curious long enough, and it will answer.*
+> 🔍 Arise, awake, and stop not till the goal is reached.
 
 ---
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: _add your link_
-- 📧 Email: _add your email_
+- 💼 LinkedIn: https://www.linkedin.com/in/shitalbhadre2000
+- 📧 Email: shitalbhadre2002@gmail.com
