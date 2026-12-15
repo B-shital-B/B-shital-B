@@ -91,8 +91,6 @@ I'm an engineer with a **Diploma in Computer Engineering** and a **B.E. in Elect
 | Project | What it does | Tech |
 |---|---|---|
 | 🍎 **Multiple Fruit Quality Assessment System** | Final-year BE project that grades fruit quality using deep learning on a Raspberry Pi | MobileNetV2, Raspberry Pi 4B, Python |
-| 🌐 **Smart Network Traffic Log & Anomaly Detection** | Web app that analyzes network logs and flags anomalies | Flask / FastAPI, MySQL, scikit-learn, Bootstrap |
-| 🛣️ **SafeRoute AI** | AI-based women safety and risk prediction system | Python, ML |
 | 📈 **E-Commerce Price & Demand Prediction** | Demand forecasting using parallel processing and cloud | PySpark, Cloud |
 | ☸️ **ClusterAI-HPC** | Kubernetes + Slurm platform with an AI dashboard | Kubernetes, Slurm, PyTorch, Prometheus/Grafana |
 | 🖼️ **Image Effects Studio** | Image in, visual effects out | C/C++, OpenCV |
