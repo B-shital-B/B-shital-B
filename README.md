@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Shital Bhadre</h1>
 
 <p align="center">
-  👩‍🎓 Engineering Graduate &nbsp;|&nbsp; 💻 Web Developer &nbsp;|&nbsp; ⚡ HPC & Linux Learner &nbsp;|&nbsp; 🎨 Creative Mind &nbsp;|&nbsp; 🛡️ Cybersecurity Enthusiast
+  👩‍🎓 Engineering Graduate  |  💻 Web Developer  |  ⚡ HPC & Linux Learner  |  🎨 Creative Mind  |  🛡️ Cybersecurity Enthusiast
 </p>
 
 <p align="center">
@@ -86,13 +86,21 @@ I'm an engineer with a **Diploma in Computer Engineering** and a **B.E. in Elect
 
 ---
 
+## ⚡ Supercomputer Hands-on Practice
+
+| System | Site | Experience |
+| :---: | :---: | :---: |
+| **PARAM Rudra Supercomputer** | C-DAC Delhi | Hands-on practice |
+| **PARAM Rudra Supercomputer** | C-DAC Pune | Hands-on practice |
+
+---
+
 ## 🚀 Featured Projects
 
 | Project | What it does | Tech |
 |---|---|---|
 | 🍎 **Multiple Fruit Quality Assessment System** | Final-year BE project that grades fruit quality using deep learning on a Raspberry Pi | MobileNetV2, Raspberry Pi 4B, Python |
 | 📈 **E-Commerce Price & Demand Prediction** | Demand forecasting using parallel processing and cloud | PySpark, Cloud |
-| ☸️ **ClusterAI-HPC** | Kubernetes + Slurm platform with an AI dashboard | Kubernetes, Slurm, PyTorch, Prometheus/Grafana |
 | 🖼️ **Image Effects Studio** | Image in, visual effects out | C/C++, OpenCV |
 
 > 🔗 Pin your best 6 repositories on your profile and link them here.
